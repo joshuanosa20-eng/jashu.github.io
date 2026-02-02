@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Curated Picks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curated product picks and honest recommendations.">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #181820;
+      --accent: #ff9f1c;
+      --text: #eaeaf0;
+      --muted: #a1a1b3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #1b1b2f, #0f0f14);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #1d1d29, #14141c);
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ffb703, #ff8c00);
+      color: #000;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(255, 159, 28, 0.4);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 159, 28, 0.15);
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Curated Picks</h1>
+  <p>
+    Thoughtfully selected products, minimal fluff, honest recommendations.
+  </p>
+</header>
+
+<main>
+
+  <div class="card">
+    <span class="tag">About</span>
+    <h2>Why This Site Exists</h2>
+    <p>
+      This website shares product recommendations and buying guides.
+      Some links are affiliate links, meaning I may earn a small commission
+      at no extra cost to you.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Featured</span>
+    <h2>Top Product Pick</h2>
+    <p>
+      One of the best options right now based on quality, price,
+      and real-world use.
+    </p>
+    <a href="#" class="btn" target="_blank">View on Amazon</a>
+  </div>
+
+  <div class="card">
+    <span class="tag">Coming Soon</span>
+    <h2>More Recommendations</h2>
+    <p>
+      New picks, comparisons, and short reviews will be added regularly.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p>
+    <strong>Affiliate Disclosure:</strong><br>
+    As an Amazon Associate I earn from qualifying purchases.
+  </p>
+</footer>
+
+</body>
+</html>
